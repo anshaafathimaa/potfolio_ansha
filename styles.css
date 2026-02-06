@@ -1,0 +1,24 @@
+:root{
+  --bg:#f6f5f3;
+  --primary:#2f2f2f;
+  --accent:#7b6d62;
+  --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--primary);line-height:1.6}
+header{position:fixed;top:0;width:100%;background:rgba(255,255,255,.8);backdrop-filter:blur(10px);padding:14px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e4e4e4;z-index:1000}
+nav a{margin-left:24px;text-decoration:none;color:var(--primary);font-weight:500;transition:.3s}
+nav a:hover{color:var(--accent)}
+section{padding:100px 12%;min-height:100vh}
+.hero{display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-family:'Playfair Display',serif;font-size:52px}
+.hero h2{margin-top:10px;color:var(--accent);font-weight:400}
+.btn{margin-top:25px;padding:12px 26px;border:1px solid var(--primary);display:inline-block;text-decoration:none;color:var(--primary);transition:.3s}
+.btn:hover{background:var(--primary);color:white}
+.card{background:var(--card);padding:30px;border-radius:16px;margin-top:30px;box-shadow:0 10px 30px rgba(0,0,0,.05);opacity:0;transform:translateY(40px);transition:1s}
+.card.show{opacity:1;transform:translateY(0)}
+.skills span{display:inline-block;background:#eee;padding:8px 14px;border-radius:20px;margin:6px;transition:.3s}
+.skills span:hover{background:var(--accent);color:white}
+footer{text-align:center;padding:30px;background:#ece9e5}
+.typing{border-right:3px solid var(--accent);white-space:nowrap;overflow:hidden}
+@media(max-width:768px){.hero h1{font-size:36px}section{padding:100px 8%}}
